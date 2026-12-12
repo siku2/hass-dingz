@@ -1,0 +1,208 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "abort": {
+      "device_already_configured": "Gailua konfiguratuta dago jada",
+      "false_positive": "Aurkitutako gailua ez da dingz bat",
+      "cannot_connect": "Ezin izan da konektatu"
+    },
+    "error": {
+      "cannot_connect": "Ezin izan da konektatu",
+      "unknown": "Ustekabeko errorea"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "host": "Ostalaria"
+        }
+      },
+      "confirm": {
+        "description": "Konfigurazioa berretsi nahi duzu?"
+      }
+    }
+  },
+  "options": {
+    "abort": {
+      "not_loaded": "Kargatu integrazioa dingz gailua konfiguratu aurretik."
+    },
+    "error": {
+      "cannot_connect": "Ezin izan da dingz gailua eguneratu",
+      "credentials_incomplete": "Idatzi erabiltzaile-izena eta pasahitza, edo utzi biak hutsik.",
+      "invalid_host": "Idatzi ostalari-izen bat edo IP helbide bat, eskemarik eta atakarik gabe."
+    },
+    "step": {
+      "init": {
+        "menu_options": {
+          "mqtt": "MQTT konexioa"
+        }
+      },
+      "mqtt": {
+        "title": "MQTT konexioa",
+        "description": "dingz gailua MQTT bitartekari honetara konektatzen da eta bere egoera Home Assistant-era bidaltzen du. Inprimakia bidaltzean, ezarpenak dingz gailuan gordetzen dira eta integrazioa berriro kargatzen da.",
+        "data": {
+          "enable": "Gaitu MQTT",
+          "host": "MQTT bitartekariaren ostalaria",
+          "port": "Ataka",
+          "ssl": "Erabili TLS",
+          "username": "Erabiltzaile-izena",
+          "password": "Pasahitza",
+          "certificate": "Zerbitzariaren ziurtagiria"
+        },
+        "data_description": {
+          "host": "Erabili IP helbide bat dingz gailuak ostalari-izena ebatzi ezin badu.",
+          "username": "Erabili Home Assistant-eko erabiltzaile bat zure dingz gailuetarako soilik.",
+          "certificate": "Bitartekariaren PEM ziurtagiria, dingz gailuak TLS konexioa egiaztatzeko behar badu."
+        }
+      }
+    }
+  },
+  "device": {
+    "output": {
+      "name": "{position}. irteera"
+    },
+    "output_light": {
+      "name": "{position}. argia"
+    },
+    "output_fan": {
+      "name": "{position}. haizagailua"
+    },
+    "output_power_socket": {
+      "name": "{position}. entxufea"
+    },
+    "blind": {
+      "name": "{position}. pertsiana"
+    },
+    "ddi": {
+      "name": "{position}. DDI kanala"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "input": {
+        "name": "{position}. sarrera"
+      },
+      "motion_0": {
+        "name": "PIR mugimendua"
+      },
+      "motion_1": {
+        "name": "Barneko PIRa"
+      },
+      "mqtt_online": {
+        "name": "MQTT"
+      }
+    },
+    "button": {
+      "reboot": {
+        "name": "Berrabiarazi"
+      },
+      "reset_pir_time_0": {
+        "name": "Berrezarri PIRaren denbora"
+      },
+      "reset_pir_time_1": {
+        "name": "Berrezarri barneko PIRaren denbora"
+      }
+    },
+    "event": {
+      "button": {
+        "name": "{position}. botoia",
+        "state": {
+          "p": "Sakatuta",
+          "r": "Askatuta",
+          "h": "Sakatze luzea",
+          "m1": "Sakatze bakuna",
+          "m2": "Sakatze bikoitza",
+          "m3": "Sakatze hirukoitza",
+          "m4": "Sakatze laukoitza",
+          "m5": "Sakatze bostekoitza"
+        }
+      },
+      "pir_0": {
+        "name": "PIR",
+        "state": {
+          "s": "Mugimendua",
+          "ss": "Presentzia",
+          "n": "Inor ez"
+        }
+      },
+      "pir_1": {
+        "name": "Barneko PIRa",
+        "state": {
+          "s": "Mugimendua",
+          "ss": "Presentzia",
+          "n": "Inor ez"
+        }
+      }
+    },
+    "light": {
+      "front": {
+        "name": "Aurreko LEDa"
+      }
+    },
+    "number": {
+      "temperature_offset": {
+        "name": "Tenperatura-zuzenketa"
+      }
+    },
+    "sensor": {
+      "brightness": {
+        "name": "Argitasuna"
+      },
+      "light_state": {
+        "name": "Argiaren egoera",
+        "state": {
+          "day": "Eguna",
+          "twilight": "Ilunabarra / egunsentia",
+          "night": "Gaua"
+        }
+      },
+      "room_temperature": {
+        "name": "Gelako tenperatura"
+      },
+      "uncompensated_temperature": {
+        "name": "Zuzendu gabeko tenperatura"
+      },
+      "cpu_temperature": {
+        "name": "CPUaren tenperatura"
+      },
+      "puck_temperature": {
+        "name": "Puck moduluaren tenperatura"
+      },
+      "fet_temperature": {
+        "name": "FETaren tenperatura"
+      },
+      "dyn_light": {
+        "name": "Argiztapen moldagarria",
+        "state": {
+          "day": "Eguna",
+          "twilight": "Ilunabarra / egunsentia",
+          "night": "Gaua"
+        }
+      },
+      "output_power": {
+        "name": "Potentzia"
+      },
+      "state_time": {
+        "name": "Egoeran emandako denbora"
+      },
+      "config_timestamp": {
+        "name": "Konfigurazioaren denbora-zigilua"
+      },
+      "diag_free": {
+        "name": "Memoria librea"
+      },
+      "diag_largest_free_block": {
+        "name": "Bloke libre handiena"
+      }
+    }
+  },
+  "issues": {
+    "output_energy_dropped": {
+      "title": "Energia-sentsoreak ez dira gehiago eskaintzen",
+      "description": "dingz energia-sentsoreak ez zituen inoiz gailuak berak ematen. Horren ordez, integrazioak sentsore integral bat sortzen zuen automatikoki potentzia-sentsoretik abiatuta. Home Assistant-en azken aldaketek eragin dute behin-behineko konponbide horrek funtzionatzeari uztea. Erabiltzen baduzu, sortu berriro sentsore integrala eskuz."
+    },
+    "mqtt_config_moved": {
+      "title": "MQTT ezarpenak beste atal batera eraman dira",
+      "description": "Honen MQTT etengailu- eta testu-entitateak kendu dira: {title}. MQTT konexioa aldatzeko, ireki dingz integrazioa, hautatu sarrera eta aukeratu \"Konfiguratu\"."
+    }
+  }
+}
