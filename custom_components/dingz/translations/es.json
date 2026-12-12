@@ -1,0 +1,208 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "abort": {
+      "device_already_configured": "El dispositivo ya está configurado",
+      "false_positive": "El dispositivo detectado no es un dingz",
+      "cannot_connect": "No se ha podido conectar"
+    },
+    "error": {
+      "cannot_connect": "No se ha podido conectar",
+      "unknown": "Error inesperado"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "host": "Host"
+        }
+      },
+      "confirm": {
+        "description": "¿Confirmar la configuración?"
+      }
+    }
+  },
+  "options": {
+    "abort": {
+      "not_loaded": "Carga la integración antes de configurar el dingz."
+    },
+    "error": {
+      "cannot_connect": "No se ha podido actualizar el dingz",
+      "credentials_incomplete": "Introduce el nombre de usuario y la contraseña, o deja ambos en blanco.",
+      "invalid_host": "Introduce un nombre de host o una dirección IP sin esquema ni puerto."
+    },
+    "step": {
+      "init": {
+        "menu_options": {
+          "mqtt": "Conexión MQTT"
+        }
+      },
+      "mqtt": {
+        "title": "Conexión MQTT",
+        "description": "El dingz se conecta a este bróker MQTT y envía su estado a Home Assistant. Al enviar el formulario, la configuración se guarda en el dingz y la integración se vuelve a cargar.",
+        "data": {
+          "enable": "Activar MQTT",
+          "host": "Host del bróker",
+          "port": "Puerto",
+          "ssl": "Usar TLS",
+          "username": "Nombre de usuario",
+          "password": "Contraseña",
+          "certificate": "Certificado del servidor"
+        },
+        "data_description": {
+          "host": "Usa una dirección IP si el dingz no puede resolver el nombre de host.",
+          "username": "Usa un usuario de Home Assistant exclusivo para tus dispositivos dingz.",
+          "certificate": "Certificado PEM del bróker, si el dingz lo necesita para verificar una conexión TLS."
+        }
+      }
+    }
+  },
+  "device": {
+    "output": {
+      "name": "Salida {position}"
+    },
+    "output_light": {
+      "name": "Luz {position}"
+    },
+    "output_fan": {
+      "name": "Ventilador {position}"
+    },
+    "output_power_socket": {
+      "name": "Enchufe {position}"
+    },
+    "blind": {
+      "name": "Persiana {position}"
+    },
+    "ddi": {
+      "name": "Canal DDI {position}"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "input": {
+        "name": "Entrada {position}"
+      },
+      "motion_0": {
+        "name": "Movimiento PIR"
+      },
+      "motion_1": {
+        "name": "PIR interno"
+      },
+      "mqtt_online": {
+        "name": "MQTT"
+      }
+    },
+    "button": {
+      "reboot": {
+        "name": "Reiniciar"
+      },
+      "reset_pir_time_0": {
+        "name": "Restablecer tiempo del PIR"
+      },
+      "reset_pir_time_1": {
+        "name": "Restablecer tiempo del PIR interno"
+      }
+    },
+    "event": {
+      "button": {
+        "name": "Botón {position}",
+        "state": {
+          "p": "Pulsado",
+          "r": "Soltado",
+          "h": "Pulsación larga",
+          "m1": "Pulsación simple",
+          "m2": "Doble pulsación",
+          "m3": "Triple pulsación",
+          "m4": "Cuádruple pulsación",
+          "m5": "Quíntuple pulsación"
+        }
+      },
+      "pir_0": {
+        "name": "PIR",
+        "state": {
+          "s": "Movimiento",
+          "ss": "Presencia",
+          "n": "Nadie"
+        }
+      },
+      "pir_1": {
+        "name": "PIR interno",
+        "state": {
+          "s": "Movimiento",
+          "ss": "Presencia",
+          "n": "Nadie"
+        }
+      }
+    },
+    "light": {
+      "front": {
+        "name": "LED frontal"
+      }
+    },
+    "number": {
+      "temperature_offset": {
+        "name": "Compensación de temperatura"
+      }
+    },
+    "sensor": {
+      "brightness": {
+        "name": "Luminosidad"
+      },
+      "light_state": {
+        "name": "Estado de la luz",
+        "state": {
+          "day": "Día",
+          "twilight": "Crepúsculo",
+          "night": "Noche"
+        }
+      },
+      "room_temperature": {
+        "name": "Temperatura ambiente"
+      },
+      "uncompensated_temperature": {
+        "name": "Temperatura sin compensar"
+      },
+      "cpu_temperature": {
+        "name": "Temperatura de la CPU"
+      },
+      "puck_temperature": {
+        "name": "Temperatura del puck"
+      },
+      "fet_temperature": {
+        "name": "Temperatura del FET"
+      },
+      "dyn_light": {
+        "name": "Iluminación adaptativa",
+        "state": {
+          "day": "Día",
+          "twilight": "Crepúsculo",
+          "night": "Noche"
+        }
+      },
+      "output_power": {
+        "name": "Potencia"
+      },
+      "state_time": {
+        "name": "Tiempo en el estado"
+      },
+      "config_timestamp": {
+        "name": "Marca de tiempo de la configuración"
+      },
+      "diag_free": {
+        "name": "Memoria libre"
+      },
+      "diag_largest_free_block": {
+        "name": "Bloque libre más grande"
+      }
+    }
+  },
+  "issues": {
+    "output_energy_dropped": {
+      "title": "Los sensores de energía ya no se proporcionan",
+      "description": "Los sensores de energía de dingz nunca procedían del propio dispositivo. En su lugar, la integración creaba automáticamente un sensor integral a partir del sensor de potencia. Los cambios recientes de Home Assistant han hecho que este método algo improvisado deje de funcionar. Si lo usas, vuelve a crear manualmente el sensor integral."
+    },
+    "mqtt_config_moved": {
+      "title": "La configuración de MQTT ha cambiado de ubicación",
+      "description": "Se han eliminado las entidades de interruptor y de texto MQTT de {title}. Para cambiar la conexión MQTT, abre la integración dingz, selecciona la entrada y elige \"Configurar\"."
+    }
+  }
+}
